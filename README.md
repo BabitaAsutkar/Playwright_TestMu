@@ -61,4 +61,4 @@ This framework adheres to the following engineering best practices:
 4.  **Resilience**: Assertions are designed to handle slight UI variations or dynamic loading where necessary.
 
 ---
-*Maintained by Senior QA Engineering Team.*
+
