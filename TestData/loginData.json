@@ -1,0 +1,17 @@
+{
+    "users":[
+        {
+            "username":"babita@gmail.com",
+            "password":"babita"
+        },
+        {
+           "username": "visual_user",
+           "password": "secret_sauce"
+        },
+       {
+           "username": "chaitali@gmail.com",
+           "password": "chaitali"
+        }
+    
+    ]
+}
